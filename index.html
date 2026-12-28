@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>福庭家具工房｜美濃加茂市の無垢オーダー家具</title>
+<meta name="description" content="岐阜県美濃加茂市の福庭家具工房。無垢材の家具を、職人が一人で1から設計し、手作りします。丸テーブルやダイニングテーブル、学習机、仏壇のほか、家具の再生も承ります。ご相談と見積りは、電話かメールでお気軽にどうぞ。">
+<meta property="og:title" content="福庭家具工房｜美濃加茂市の無垢オーダー家具">
+<meta property="og:description" content="最初の線から、最後の仕上げまで。美濃加茂の職人ひとり。無垢材のオーダー家具工房です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=1200&amp;h=756&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c2e26'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f3eddd' font-family='sans-serif'%3E福%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Kaku+Gothic+New:wght@500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "福庭家具工房",
+  "address": { "@type": "PostalAddress", "postalCode": "505-0046", "addressRegion": "岐阜県", "addressLocality": "美濃加茂市", "streetAddress": "西町4丁目-194番地" },
+  "telephone": "0574-27-1290",
+  "email": "info@fukuniwa.com"
+}
+</script>
+<style>
+:root {
+  /* 色：工房の深緑・木肌の生成り・電話の赤茶（赤茶はボタンだけ） */
+  --green: #1c2e26;
+  --green-soft: #4c6156;
+  --cream: #f3eddd;
+  --cream-deep: #e7dec7;
+  --accent: #a8431f;
+  --line: rgba(28, 46, 38, .4);
+  /* 文字 */
+  --head: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-l: 32px;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-b: 16px;
+  --fs-n: 12px;
+  /* 余白・角 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 0;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--cream); color: var(--green); font: 400 var(--fs-b)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; text-wrap: pretty; }
+h1, h2, h3, p, dl, dd, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--head); font-weight: 500; line-height: 1.4; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: #5a5546; filter: saturate(.8) contrast(1.05) sepia(.12); }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.dark { --line: rgba(196, 208, 164, .44); background: var(--green); color: var(--cream); }
+.deep { background: var(--cream-deep); }
+.phrase { display: inline-block; }
+.label { margin-bottom: 16px; font: 500 var(--fs-n)/1.4 var(--head); letter-spacing: .24em; }
+.title { font-size: var(--fs-h); letter-spacing: .08em; }
+.sub { font-size: var(--fs-s); letter-spacing: .06em; }
+.lead { margin-top: 24px; }
+.photo { overflow: hidden; border-radius: var(--radius); }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 寸法線：図面のように、線の両端に目盛りを立てて名前を挟む */
+.dim { display: flex; align-items: center; gap: 16px; margin-top: 8px; font: 500 var(--fs-b)/1.4 var(--head); letter-spacing: .1em; }
+.dim::before, .dim::after { content: ""; flex: 1; height: 16px; background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat; }
+.dim::before { border-left: 1px solid var(--line); }
+.dim::after { border-right: 1px solid var(--line); }
+
+/* ボタン */
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 4px; border: 1px solid currentColor; border-radius: var(--radius); font-size: 14px; font-weight: 500; line-height: 1.4; text-align: center; text-decoration: none; white-space: nowrap; transition: opacity .3s ease; }
+.button:hover { opacity: .84; }
+.button-main { border-color: var(--accent); background: var(--accent); color: #fff; }
+
+/* ヘッダー */
+.header { position: absolute; z-index: 3; inset: 0 0 auto; color: var(--cream); }
+.header-inner { display: flex; align-items: center; min-height: 56px; }
+.brand { font: 500 14px/1.4 var(--head); letter-spacing: .16em; }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: #101a15; color: var(--cream); }
+.hero-photo { position: absolute; inset: 0; overflow: hidden; }
+.hero-photo img { filter: saturate(.88) contrast(1.04) sepia(.08); animation: zoom 20s ease-out both; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(16, 26, 21, .64), rgba(16, 26, 21, .16) 24%, rgba(16, 26, 21, .16) 44%, rgba(16, 26, 21, .84) 64%, rgba(16, 26, 21, .94)), linear-gradient(to left, rgba(16, 26, 21, .72), rgba(16, 26, 21, .64) 20%, rgba(16, 26, 21, 0) 44%); }
+.hero-inner { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; padding-top: 64px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.hero-name { display: flex; flex-direction: column; align-self: flex-end; gap: 8px; font-size: 40px; line-height: 1; letter-spacing: .12em; writing-mode: vertical-rl; }
+.hero-name::after { content: ""; width: 16px; margin-bottom: .12em; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; background: linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat; transform-origin: top; animation: draw 1.6s ease-out both; }
+@keyframes draw { from { transform: scaleY(0); } to { transform: none; } }
+.hero-copy { font: 500 24px/1.5 var(--head); letter-spacing: .08em; }
+.hero-copy .phrase, .final-title .phrase { white-space: nowrap; }
+.hero-sub { margin: 8px 0 24px; }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* 選ばれる理由 */
+.reasons { display: grid; gap: 64px; margin-top: 40px; }
+.reason { display: grid; gap: 24px; }
+.reason-photo { aspect-ratio: 3 / 2; margin: 0 calc(var(--pad) * -1); }
+.reason-text { padding-top: 24px; border-top: 1px solid var(--line); }
+.reason-number { font: 500 var(--fs-l)/1 var(--head); letter-spacing: .04em; }
+.reason h3 { margin-top: 16px; }
+.reason p { margin-top: 8px; }
+
+/* 作れる家具 */
+.works { display: grid; gap: 40px; margin-top: 40px; }
+.works-column { display: grid; align-content: start; gap: 40px; }
+.work:nth-child(odd) { margin-right: calc(var(--pad) * -1); }
+.work:nth-child(even) { margin-left: calc(var(--pad) * -1); }
+.work:nth-child(odd) .dim { margin-right: var(--pad); }
+.work:nth-child(even) .dim { margin-left: var(--pad); }
+.tall { aspect-ratio: 4 / 5; }
+.wide { aspect-ratio: 4 / 3; }
+.square { aspect-ratio: 1; }
+.works-more { display: grid; gap: 40px; margin-top: 64px; }
+.works-more > div { padding-top: 24px; border-top: 1px solid var(--line); }
+.items { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; }
+.works-note { margin-top: 40px; }
+
+/* 樹種 */
+.wood-photo { aspect-ratio: 4 / 3; }
+.wood-text { padding-top: 64px; padding-bottom: var(--section); }
+.woods { display: grid; grid-template-columns: 1fr 1fr; margin-top: 40px; border-bottom: 1px solid var(--line); }
+.woods li { display: flex; align-items: center; min-height: 72px; border-top: 1px solid var(--line); font: 500 18px/1.4 var(--head); letter-spacing: .06em; }
+.woods li:last-child { grid-column: 1 / -1; }
+
+/* フルオーダーと再生 */
+.make { display: grid; gap: 64px; margin-top: 40px; }
+.make .photo { aspect-ratio: 4 / 3; margin: 0 calc(var(--pad) * -1); }
+.make h3 { margin-top: 24px; }
+.make p { margin-top: 8px; }
+
+/* 注文の流れ */
+.steps { margin-top: 40px; }
+.steps li { position: relative; padding: 0 0 40px 40px; }
+.steps li::before { content: ""; position: absolute; top: 14px; bottom: -14px; left: 0; width: 16px; border-top: 1px solid var(--line); background: linear-gradient(var(--line), var(--line)) center / 1px 100% no-repeat; }
+.steps li:last-child::before { bottom: 0; border-bottom: 1px solid var(--line); }
+.steps p { margin-top: 8px; }
+.gift { margin-top: 64px; padding: 24px 20px; border: 1px solid var(--line); }
+.gift p { margin-top: 16px; }
+
+/* アクセス */
+.access-grid { display: grid; gap: 40px; margin-top: 40px; }
+.access-grid > * { min-width: 0; }
+.facts { align-self: start; border-bottom: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 80px 1fr; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); }
+.facts dt { font-weight: 500; }
+.facts .link { margin: -8px 0; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: #cfc6ad; filter: saturate(.6) sepia(.12); }
+.map .link { margin: 8px var(--pad) 0; }
+
+/* よくある質問 */
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: 500 17px/1.6 var(--head); letter-spacing: .02em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 32px 24px 0; }
+
+/* 最終CTA */
+.final { position: relative; overflow: hidden; padding: 160px 0 120px; }
+.final-photo { position: absolute; inset: 0; }
+.final-photo::after { content: ""; position: absolute; inset: 0; background: rgba(16, 26, 21, .72); }
+.final .wrap { position: relative; }
+.final-title { font-size: 24px; letter-spacing: .08em; line-height: 1.7; }
+.final-text { margin: 24px 0 40px; }
+.final .buttons { grid-template-columns: 1fr; gap: 16px; max-width: 720px; }
+.final .button { min-height: 72px; font-size: 18px; }
+
+/* フッター */
+.footer { padding: 64px 0 40px; }
+.footer-name { margin-bottom: 16px; font: 500 26px/1.4 var(--head); letter-spacing: .16em; }
+.footer .note { margin-top: 24px; font-size: var(--fs-n); }
+.footer .credit { margin-top: 40px; color: var(--green-soft); font-size: 11px; }
+
+/* 固定バー（スマホだけ。ファーストビューを過ぎてから出す） */
+.fixed-bar { position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom); background: var(--accent); transition: transform .3s ease, visibility .3s; }
+.js .fixed-bar:not(.is-shown) { visibility: hidden; transform: translateY(100%); }
+.fixed-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); color: #fff; font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.fixed-bar a:focus-visible { outline-offset: -8px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+.late { --delay: .1s; }
+
+@media (max-width: 374px) {
+  .hero-name { letter-spacing: .04em; }
+  .hero-copy, .final-title { font-size: 22px; }
+  .buttons .button { font-size: 13px; }
+}
+@media (min-width: 768px) {
+  :root { --fs-l: 40px; --fs-h: 32px; --fs-s: 24px; --pad: 40px; --section: 120px; }
+  body { padding-bottom: 0; }
+  .fixed-bar { display: none; }
+  .button { font-size: 16px; }
+  .brand { font-size: 16px; }
+  .header-inner { min-height: 72px; }
+  .hero-inner { padding-top: 104px; padding-bottom: 64px; }
+  .hero-name { gap: 16px; font-size: 72px; }
+  .hero-name::after { width: 24px; }
+  .hero-copy { font-size: 40px; }
+  .hero-sub { margin: 16px 0 32px; }
+  .hero .buttons { max-width: 480px; gap: 16px; }
+  .reasons { gap: 96px; margin-top: 64px; }
+  .reason { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .reason:nth-child(even) > :first-child { order: 2; }
+  .reason-photo { margin: 0; }
+  .works { grid-template-columns: 7fr 5fr; gap: 64px; margin-top: 64px; }
+  .works-column { gap: 64px; }
+  .works-column + .works-column { margin-top: 160px; }
+  .work:nth-child(n), .work:nth-child(n) .dim { margin-left: 0; margin-right: 0; }
+  .work:nth-child(n) .dim { margin-top: 16px; font-size: 18px; }
+  .works-more { grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 96px; }
+  .wood { display: grid; grid-template-columns: 1fr 1fr; }
+  .wood-photo { aspect-ratio: auto; min-height: 720px; }
+  .wood-text { align-self: center; max-width: 550px; padding: 96px 40px 96px 64px; }
+  .make { grid-template-columns: 1fr 1fr; margin-top: 64px; }
+  .make .photo { margin: 0; }
+  .make > :last-child { margin-top: 96px; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 64px; }
+  .steps li { padding: 40px 24px 0 0; }
+  .steps li::before, .steps li:last-child::before { top: 0; right: 0; bottom: auto; width: auto; height: 16px; border-top: 0; border-bottom: 0; border-left: 1px solid var(--line); background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat; }
+  .steps li:last-child::before { border-right: 1px solid var(--line); }
+  .gift { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 40px; }
+  .gift p { margin-top: 0; }
+  .map { margin: 0; }
+  .map .link { margin: 8px 0 0; }
+  .faq-button { font-size: 18px; }
+  .final { padding: 240px 0 120px; }
+  .final-title { font-size: 40px; }
+  .final .buttons { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .wood-text { padding: 64px 40px; }
+  .wood .title { font-size: 28px; }
+  .steps { grid-template-columns: 1fr 1fr; gap: 40px 0; }
+}
+@media (min-width: 1024px) {
+  .hero-photo::after { background: linear-gradient(to right, rgba(16, 26, 21, .88), rgba(16, 26, 21, .76) 48%, rgba(16, 26, 21, 0) 68%), linear-gradient(to bottom, rgba(16, 26, 21, .48), rgba(16, 26, 21, 0) 24%); }
+  .hero-inner { flex-direction: row; justify-content: flex-start; align-items: flex-end; gap: 64px; padding-bottom: 88px; }
+  .hero-photo { right: -12%; }
+  .hero-name { font-size: 80px; }
+  .hero .buttons { max-width: 440px; }
+  .access-grid { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 64px; }
+  .faq-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .hero-inner { gap: 40px; }
+  .hero-copy { font-size: 32px; }
+  .hero-sub { max-width: 18em; }
+  .hero .buttons { max-width: 380px; }
+  .hero .button { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="wrap header-inner">
+    <p class="brand">無垢オーダー家具 福庭家具工房</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <div class="hero-photo"><picture><source media="(min-width:1024px)" srcset="https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=2200&amp;h=1467&amp;auto=format&amp;fit=crop 2200w" sizes="100vw" width="1600" height="1067"><img src="https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=1200&amp;h=1920&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.7&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=800&amp;h=1280&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.7&amp;fp-y=0.5 800w, https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=1200&amp;h=1920&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.7&amp;fp-y=0.5 1200w" sizes="110vw" width="1200" height="1920" alt="夕方の光を受けて、深緑の壁の前に並ぶ木のテーブルと椅子" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.previousElementSibling.remove();this.srcset='';this.src='https://images.unsplash.com/photo-1577140917170-285929fb55b7?q=80&amp;w=1200&amp;h=1800&amp;auto=format&amp;fit=crop'"></picture></div>
+  <div class="wrap hero-inner">
+    <h1 class="hero-name">福庭家具工房</h1>
+    <div class="hero-text">
+      <p class="hero-copy"><span class="phrase">最初の線から、</span><br><span class="phrase">最後の仕上げまで。</span><br><span class="phrase">美濃加茂の職人ひとり。</span></p>
+      <p class="hero-sub"><span class="phrase">岐阜県美濃加茂市の家具工房です。</span><span class="phrase">無垢材の家具を、注文で作ります。</span></p>
+      <div class="buttons">
+        <a class="button button-main" href="tel:0574271290">電話で相談する</a>
+        <a class="button" href="mailto:info@fukuniwa.com?subject=%E5%AE%B6%E5%85%B7%E3%81%AE%E6%B3%A8%E6%96%87%E3%83%BB%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E7%9B%B8%E8%AB%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section" aria-labelledby="reason-title">
+  <div class="wrap">
+    <p class="label" lang="en">REASON</p>
+    <h2 class="title" id="reason-title"><span class="phrase">作る人がひとりだから、</span><span class="phrase">話がそのまま形になる</span></h2>
+    <div class="reasons">
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1631396326838-de37e5f8bcbc?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1631396326838-de37e5f8bcbc?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1631396326838-de37e5f8bcbc?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="800" alt="作業台の板に鉋をかける職人の手元。削りくずが積もっている" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1497219055242-93359eeed651?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text">
+          <span class="reason-number">01</span>
+          <h3 class="sub">すべての工程を、<span class="phrase">職人ひとりの手で</span></h3>
+          <p>設計から仕上げまで、同じ職人が手がけます。一品ずつ、手間と時間をかけて作ります。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.36&amp;fp-y=0.62&amp;fp-z=1.35" srcset="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.36&amp;fp-y=0.62&amp;fp-z=1.35 800w, https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.36&amp;fp-y=0.62&amp;fp-z=1.35 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="800" alt="広げた図面に、定規をそえて線を引く手" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1497218770144-3fea6dbc33fe?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text">
+          <span class="reason-number">02</span>
+          <h3 class="sub">部屋に合わせて、<span class="phrase">1から設計</span></h3>
+          <p>置く場所の広さや、ふだんの使い方をうかがいます。それに合わせて、世界にひとつの家具を作ります。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1425153183311-601003867b82?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1425153183311-601003867b82?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1425153183311-601003867b82?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="800" alt="木口をこちらに向けて積まれた、太さの違う丸太" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1678184095759-db539ff697a2?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text">
+          <span class="reason-number">03</span>
+          <h3 class="sub">木の種類から選ぶ、<span class="phrase">無垢の家具</span></h3>
+          <p>色も木目も、木によって違います。長く使うものだから、好きな木を選んでください。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 作れる家具 -->
+<section class="section deep" aria-labelledby="works-title">
+  <div class="wrap">
+    <p class="label" lang="en">FURNITURE</p>
+    <h2 class="title" id="works-title"><span class="phrase">食卓から仏壇まで、</span><span class="phrase">毎日ふれる家具を作る</span></h2>
+    <div class="works">
+      <div class="works-column">
+        <div class="work fade"><div class="tall"><div class="photo"><img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.72&amp;fp-z=1.25" srcset="https://images.unsplash.com/photo-1577140917170-285929fb55b7?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.72&amp;fp-z=1.25 800w, https://images.unsplash.com/photo-1577140917170-285929fb55b7?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.72&amp;fp-z=1.25 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="1600" alt="木の床に置かれた、角の丸いダイニングテーブルと椅子" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1704751513218-4a03217ff91e?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop'"></div></div><h3 class="dim">ダイニングテーブル</h3></div>
+        <div class="work fade"><div class="wide"><div class="photo"><img src="https://images.unsplash.com/photo-1581428982868-e410dd047a90?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6" srcset="https://images.unsplash.com/photo-1581428982868-e410dd047a90?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6 800w, https://images.unsplash.com/photo-1581428982868-e410dd047a90?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="900" alt="ソファーの前に置かれた、木目のはっきりしたテーブル" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1577140917170-285929fb55b7?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div></div><h3 class="dim">リビングテーブル</h3></div>
+      </div>
+      <div class="works-column">
+        <div class="work fade"><div class="tall"><div class="photo"><img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1.1" srcset="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1.1 800w, https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6&amp;fp-z=1.1 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="1600" alt="窓の光が差す壁ぎわの、木の脚の机と椅子" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop'"></div></div><h3 class="dim">学習机</h3></div>
+        <div class="work fade"><div class="square"><div class="photo"><img src="https://images.unsplash.com/photo-1549497538-303791108f95?q=80&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.44&amp;fp-y=0.46&amp;fp-z=1.5" srcset="https://images.unsplash.com/photo-1549497538-303791108f95?q=80&amp;w=800&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.44&amp;fp-y=0.46&amp;fp-z=1.5 800w, https://images.unsplash.com/photo-1549497538-303791108f95?q=80&amp;w=1200&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.44&amp;fp-y=0.46&amp;fp-z=1.5 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="1200" alt="暗がりのなか、光を受けて立つ木の椅子" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?q=80&amp;w=800&amp;h=800&amp;auto=format&amp;fit=crop'"></div></div><h3 class="dim">椅子</h3></div>
+      </div>
+    </div>
+    <div class="works-more">
+      <div>
+        <h3 class="sub">ほかにも作れる家具</h3>
+        <ul class="items"><li>丸テーブル（円卓）</li><li>座卓</li><li>ベンチ</li><li>ベッド</li><li>テレビボード</li><li>ソファー用テーブル</li><li>仏壇</li><li>厨子</li></ul>
+      </div>
+      <div>
+        <h3 class="sub">セミオーダーで選べる家具</h3>
+        <ul class="items"><li>丸テーブル</li><li>シンプルテーブル</li><li>ダイニングテーブル</li><li>座卓</li><li>学習机関連</li><li>ベンチ</li><li>椅子</li><li>ベッド</li></ul>
+      </div>
+    </div>
+    <p class="works-note">価格は、ご注文の内容ごとに見積りで決まります。</p>
+  </div>
+</section>
+
+<!-- 樹種 -->
+<section class="wood dark" aria-labelledby="wood-title">
+  <div class="photo wood-photo"><img src="https://images.unsplash.com/photo-1678184095759-db539ff697a2?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1678184095759-db539ff697a2?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1678184095759-db539ff697a2?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="1500" alt="緑の壁の棚に、ぎっしりと積まれた板材" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1425153183311-601003867b82?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap wood-text">
+    <p class="label" lang="en">WOOD</p>
+    <h2 class="title" id="wood-title"><span class="phrase">どの木と暮らすか、</span><span class="phrase">選ぶ時間も楽しい</span></h2>
+    <ul class="woods">
+      <li>ブナ（ビーチ）</li>
+      <li>ハードメイプル</li>
+      <li>ブラックチェリー</li>
+      <li>タモ</li>
+      <li>クリ</li>
+      <li>クルミ</li>
+      <li>山桜</li>
+      <li>ナラ</li>
+      <li>ブラックウォールナット</li>
+    </ul>
+    <p class="lead">ここにない木も、ご相談ください。家具の使い方を聞きながら、一緒に選びます。</p>
+  </div>
+</section>
+
+<!-- フルオーダーと家具再生 -->
+<section class="section" aria-labelledby="make-title">
+  <div class="wrap">
+    <p class="label" lang="en">ORDER &amp; REPAIR</p>
+    <h2 class="title" id="make-title"><span class="phrase">新しく作る。</span><span class="phrase">思い出の家具も生かす</span></h2>
+    <div class="make">
+      <article class="fade">
+        <div class="photo"><img src="https://images.unsplash.com/photo-1497219055242-93359eeed651?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1497219055242-93359eeed651?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1497219055242-93359eeed651?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="800" alt="木の板に線を彫り込む、鑿を持った指先" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1497218770144-3fea6dbc33fe?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">フルオーダー</h3>
+        <p>部屋の様子と使い方をうかがい、1から設計します。置きたい場所の寸法もお聞かせください。</p>
+      </article>
+      <article class="fade late">
+        <div class="photo"><img src="https://images.unsplash.com/photo-1704167674713-649193461719?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1704167674713-649193461719?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1704167674713-649193461719?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 540px, 100vw" width="1200" height="800" alt="手袋をした両手で、木の引き出しの縁を削るところ" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1497219055242-93359eeed651?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">家具再生（リフォーム）</h3>
+        <p>使わなくなった家具の作り直しも行っています。手放す前に、一度ご相談ください。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ご注文の流れ -->
+<section class="section dark" aria-labelledby="flow-title">
+  <div class="wrap">
+    <p class="label" lang="en">FLOW</p>
+    <h2 class="title" id="flow-title"><span class="phrase">見積りに納得してから、</span><span class="phrase">作り始める</span></h2>
+    <ol class="steps fade">
+      <li><h3 class="sub">相談</h3><p>作りたい家具と、置く場所をお聞かせください。</p></li>
+      <li><h3 class="sub">見積り</h3><p>ご要望をもとに、価格をお出しします。</p></li>
+      <li><h3 class="sub">制作</h3><p>入金の確認後に材料を手配し、作り始めます。</p></li>
+      <li><h3 class="sub">お届け</h3><p>オーダー品のため、完成まで日数がかかります。</p></li>
+    </ol>
+    <div class="gift">
+      <h3 class="sub">美濃加茂市の<span class="phrase">ふるさと納税でも</span><span class="phrase">注文できます</span></h3>
+      <p>返礼品に「オーダー家具制作権」があります。寄付の前に工房へ相談し、見積りをご確認ください。そのあとで、寄付をお申し込みいただきます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section class="section deep" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="label" lang="en">ACCESS</p>
+    <h2 class="title" id="access-title"><span class="phrase">美濃加茂市西町。</span><span class="phrase">土日祝も電話できる工房</span></h2>
+    <div class="access-grid">
+      <dl class="facts fade">
+        <div><dt>所在地</dt><dd>〒505-0046<br><span class="phrase">岐阜県美濃加茂市</span><span class="phrase">西町4丁目-194番地</span></dd></div>
+        <div><dt>電話</dt><dd><a class="link" href="tel:0574271290">0574-27-1290</a></dd></div>
+        <div><dt>携帯</dt><dd><a class="link" href="tel:09066423717">090-6642-3717</a></dd></div>
+        <div><dt>受付時間</dt><dd><span class="phrase">8:00〜20:00</span><span class="phrase">（土日祝も受付）</span></dd></div>
+        <div><dt>メール</dt><dd><a class="link" href="mailto:info@fukuniwa.com?subject=%E5%AE%B6%E5%85%B7%E3%81%AE%E6%B3%A8%E6%96%87%E3%83%BB%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E7%9B%B8%E8%AB%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">info@fukuniwa.com</a></dd></div>
+      </dl>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82%E8%A5%BF%E7%94%BA4%E4%B8%81%E7%9B%AE-194%E7%95%AA%E5%9C%B0+%E7%A6%8F%E5%BA%AD%E5%AE%B6%E5%85%B7%E5%B7%A5%E6%88%BF&amp;output=embed" title="福庭家具工房の地図" width="600" height="400" loading="lazy"></iframe>
+        <a class="link" href="https://maps.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82%E8%A5%BF%E7%94%BA4%E4%B8%81%E7%9B%AE-194%E7%95%AA%E5%9C%B0+%E7%A6%8F%E5%BA%AD%E5%AE%B6%E5%85%B7%E5%B7%A5%E6%88%BF" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label" lang="en">FAQ</p>
+      <h2 class="title" id="faq-title"><span class="phrase">頼む前に、</span><span class="phrase">気になること</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">価格はどう決まりますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-1">見積りで決まります。大きさや木の種類が、ご注文ごとに違うためです。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">ふるさと納税で注文できますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-2">はい、できます。先に内容と見積りを決めるため、寄付の前に工房へご相談ください。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">完成までどれくらいかかりますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-3">すぐにはお渡しできません。材料の手配から始め、職人が一人で作るためです。目安は相談時にお尋ねください。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-4">古い家具の再生もできますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-4">はい、行っています。家具によってできることが違うため、まずは状態をお聞かせください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最終CTA -->
+<section class="final dark" aria-labelledby="final-title">
+  <div class="final-photo"><img src="https://images.unsplash.com/photo-1631396326646-c06a935ff3a6?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.74" srcset="https://images.unsplash.com/photo-1631396326646-c06a935ff3a6?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.74 800w, https://images.unsplash.com/photo-1631396326646-c06a935ff3a6?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.74 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1067" alt="天井の低い工房で、背の高い木の椅子を組み立てる職人" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1631396326838-de37e5f8bcbc?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <h2 class="final-title" id="final-title"><span class="phrase">最初の線から、</span><br><span class="phrase">最後の仕上げまで。</span><br><span class="phrase">美濃加茂の職人ひとり。</span></h2>
+    <p class="final-text"><span class="phrase">まだ形が決まっていなくても、</span><span class="phrase">ご相談ください。</span></p>
+    <div class="buttons">
+      <a class="button button-main" href="tel:0574271290">電話で相談する</a>
+      <a class="button" href="mailto:info@fukuniwa.com?subject=%E5%AE%B6%E5%85%B7%E3%81%AE%E6%B3%A8%E6%96%87%E3%83%BB%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E7%9B%B8%E8%AB%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-name">福庭家具工房</p>
+    <p>〒505-0046 <span class="phrase">岐阜県美濃加茂市</span><span class="phrase">西町4丁目-194番地</span></p>
+    <p><a class="link" href="tel:0574271290">0574-27-1290</a></p>
+    <p><a class="link" href="mailto:info@fukuniwa.com?subject=%E5%AE%B6%E5%85%B7%E3%81%AE%E6%B3%A8%E6%96%87%E3%83%BB%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E7%9B%B8%E8%AB%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">info@fukuniwa.com</a></p>
+    <p class="note">このサイトは福庭家具工房の紹介ページです。写真はイメージです。</p>
+    <p class="credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="fixed-bar"><a href="tel:0574271290">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll(".faq-button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    answer.hidden = true;
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      answer.hidden = open;
+    });
+  });
+  var items = document.querySelectorAll(".fade");
+  var bar = document.querySelector(".fixed-bar");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (item) { item.classList.add("is-visible"); });
+    bar.classList.add("is-shown");
+    return;
+  }
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle("is-shown", !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector(".hero"));
+  // スクロールに合わせたフェードイン
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  items.forEach(function (item) { observer.observe(item); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
